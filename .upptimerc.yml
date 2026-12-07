@@ -2,17 +2,25 @@ owner: pogres
 repo: status
 user-agent: pogres-status
 
+# Checks run from Globalping probes in Turkey, where Pogres users are, instead of the GitHub runner (US), so the
+# response times match what users see. GLOBALPING_TOKEN (repo secret) raises the limit to 500 tests per hour.
 sites:
   - name: Web sitesi
     slug: web
+    type: globalping
+    location: Turkey
     url: https://pogres.com/tr
     maxResponseTime: 5000
   - name: Ofis paneli
     slug: panel
+    type: globalping
+    location: Turkey
     url: https://pogres.com/tr/login
     maxResponseTime: 5000
   - name: API ve veritabanı
     slug: api
+    type: globalping
+    location: Turkey
     url: https://pogres.com/api/v1/public/health
     maxResponseTime: 5000
 
@@ -39,7 +47,7 @@ status-website:
   themeUrl: https://status.pogres.com/pogres.css
   customHeadHtml: '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">'
   introTitle: "**Pogres** sistem durumu"
-  introMessage: "Pogres web sitesi, ofis paneli ve API'nin anlık durumu. Kontroller 5 dakikada bir yapılır; kesintiler ve planlı bakımlar bu sayfada duyurulur."
+  introMessage: "Pogres web sitesi, ofis paneli ve API'nin anlık durumu. Kontroller Türkiye'deki ölçüm noktalarından 5 dakikada bir yapılır; kesintiler ve planlı bakımlar bu sayfada duyurulur."
   navbar:
     - title: Durum
       href: /
