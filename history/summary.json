@@ -1,7 +1,7 @@
 [
   {
-    "name": "Web sitesi",
-    "url": "https://pogres.com/tr",
+    "name": "Web uygulaması",
+    "url": "https://pogres.com/api/deployment",
     "icon": "https://icons.duckduckgo.com/ip3/pogres.com.ico",
     "slug": "web",
     "status": "up",
@@ -10,29 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 731,
-    "timeDay": 731,
-    "timeWeek": 731,
-    "timeMonth": 731,
-    "timeYear": 731,
-    "dailyMinutesDown": {}
-  },
-  {
-    "name": "Ofis paneli",
-    "url": "https://pogres.com/tr/login",
-    "icon": "https://icons.duckduckgo.com/ip3/pogres.com.ico",
-    "slug": "panel",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 882,
-    "timeDay": 882,
-    "timeWeek": 882,
-    "timeMonth": 882,
-    "timeYear": 882,
+    "time": 473,
+    "timeDay": 473,
+    "timeWeek": 473,
+    "timeMonth": 473,
+    "timeYear": 473,
     "dailyMinutesDown": {}
   },
   {
@@ -46,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 557,
-    "timeDay": 557,
-    "timeWeek": 557,
-    "timeMonth": 557,
-    "timeYear": 557,
+    "time": 469,
+    "timeDay": 469,
+    "timeWeek": 469,
+    "timeMonth": 469,
+    "timeYear": 469,
     "dailyMinutesDown": {}
   }
 ]
