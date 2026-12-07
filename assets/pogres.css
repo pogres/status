@@ -1,0 +1,45 @@
+/* Pogres brand theme (Turuncu Taban). Warm paper neutrals, harbor blue actions, Pogres orange accent. */
+:root {
+  --body-background-color: #fcfaf9;
+  --body-text-color: #121921;
+  --card-background-color: #ffffff;
+  --nav-background-color: #ffffff;
+  --nav-border-bottom-color: #e9e5e4;
+  --nav-current-border-bottom-color: #f24e0f;
+  --card-border-color: #e9e5e4;
+  --down-border-left-color: #e0312e;
+  --down-background-color: #ffe9e6;
+  --degraded-border-left-color: #cf8925;
+  --up-border-left-color: #0d9373;
+  --tag-color: #ffffff;
+  --tag-up-background-color: #0d9373;
+  --tag-down-background-color: #e0312e;
+  --tag-degraded-background-color: #ad6e0a;
+  --change-background-color: #f3bd7f;
+  --error-button-border-color: #014a77;
+  --error-button-background-color: #025c93;
+  --error-button-color: #ffffff;
+  --submit-button-border-color: #014a77;
+  --submit-button-background-color: #025c93;
+  --submit-button-color: #ffffff;
+  --graph-opacity: 1;
+  --graph-filter: none;
+}
+
+body {
+  font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: #025c93;
+}
+
+nav img {
+  height: 1.75rem;
+  width: auto;
+}

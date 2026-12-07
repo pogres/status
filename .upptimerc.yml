@@ -1,31 +1,110 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: pogres
+repo: status
+user-agent: pogres-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Web sitesi
+    slug: web
+    url: https://pogres.com/tr
+    maxResponseTime: 5000
+  - name: Ofis paneli
+    slug: panel
+    url: https://pogres.com/tr/login
+    maxResponseTime: 5000
+  - name: API ve veritabanı
+    slug: api
+    url: https://pogres.com/api/v1/public/health
+    maxResponseTime: 5000
+
+assignees:
+  - tgezginis
+
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+
+# The organization forbids that marker in commit messages, so every Upptime message is set without it.
+commitMessages:
+  readmeContent: ":pencil: Update summary in README [upptime]"
+  summaryJson: ":card_file_box: Update status summary [upptime]"
+  statusChange: "$EMOJI $SITE_NAME is $STATUS ($RESPONSE_CODE in $RESPONSE_TIME ms) [upptime]"
+  graphsUpdate: ":bento: Update graphs [upptime]"
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.pogres.com
+  name: Pogres Durum
+  logoUrl: https://status.pogres.com/logo.svg
+  favicon: https://status.pogres.com/favicon.png
+  faviconSvg: https://status.pogres.com/favicon.svg
+  themeUrl: https://status.pogres.com/pogres.css
+  customHeadHtml: '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">'
+  introTitle: "**Pogres** sistem durumu"
+  introMessage: "Pogres web sitesi, ofis paneli ve API'nin anlık durumu. Kontroller 5 dakikada bir yapılır; kesintiler ve planlı bakımlar bu sayfada duyurulur."
   navbar:
-    - title: Status
+    - title: Durum
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: pogres.com
+      href: https://pogres.com
 
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+i18n:
+  activeIncidents: Devam eden olaylar
+  allSystemsOperational: Tüm sistemler çalışıyor
+  incidentReport: "Olay #$NUMBER raporu →"
+  activeIncidentSummary: $DATE tarihinde açıldı, $POSTS güncelleme
+  incidentTitle: Olay $NUMBER ayrıntıları
+  incidentDetails: Olay ayrıntıları
+  incidentFixed: Giderildi
+  incidentOngoing: Devam ediyor
+  incidentOpenedAt: Açılış
+  incidentClosedAt: Kapanış
+  incidentViewOnGitHub: GitHub'da görüntüle ve takip et
+  incidentCommentSummary: $DATE tarihinde $AUTHOR yazdı
+  incidentBack: ← Tüm olaylara dön
+  pastIncidents: Geçmiş olaylar
+  pastIncidentsResolved: $MINUTES dakikada giderildi, $POSTS güncelleme
+  liveStatus: Anlık durum
+  overallUptime: "Genel erişilebilirlik: $UPTIME"
+  overallUptimeTitle: Genel erişilebilirlik
+  averageResponseTime: "Ortalama yanıt süresi: $TIMEms"
+  averageResponseTimeTitle: Ortalama yanıt
+  sevelDayResponseTime: 7 günlük yanıt süresi
+  responseTimeMs: Yanıt süresi (ms)
+  up: Çalışıyor
+  down: Erişilemiyor
+  degraded: Yavaş
+  ms: ms
+  loading: Yükleniyor
+  navGitHub: GitHub
+  footer: "© Pogres. Bu sayfa [açık kaynaktır]($REPO) ve [Upptime](https://upptime.js.org) ile çalışır."
+  rateLimitExceededTitle: İstek sınırı aşıldı
+  rateLimitExceededIntro: Bir saat içinde yapılabilecek istek sayısını aştınız. Lütfen biraz bekleyip tekrar deneyin ya da bir GitHub kişisel erişim anahtarı ekleyin.
+  rateLimitExceededWhatDoesErrorMean: Bu hata ne anlama geliyor?
+  rateLimitExceededErrorMeaning: Bu sayfa anlık durumu GitHub API'sinden alır. GitHub her IP adresine saatte 60 istek hakkı verir ve bu hak doldu.
+  rateLimitExceededErrorHowCanFix: Nasıl düzeltebilirim?
+  rateLimitExceededErrorFix: Bir saat sonra hakkınız yenilenir. Ya da GitHub kişisel erişim anahtarınızı ekleyerek saatte 5.000 istek hakkı alabilirsiniz.
+  rateLimitExceededGeneratePAT: Kişisel erişim anahtarı nasıl oluşturulur?
+  rateLimitExceededHasSet: Kişisel erişim anahtarınız tanımlı.
+  rateLimitExceededRemoveToken: Anahtarı kaldır
+  rateLimitExceededGitHubPAT: GitHub kişisel erişim anahtarı
+  rateLimitExceededCopyPastePAT: Anahtarınızı yapıştırın
+  rateLimitExceededSaveToken: Anahtarı kaydet
+  errorTitle: Bir hata oluştu
+  errorIntro: Güncel durum bilgisi alınırken bir hata oluştu.
+  errorText: Birkaç dakika sonra tekrar deneyin.
+  errorHome: Ana sayfaya dön
+  pastScheduledMaintenance: Geçmiş planlı bakımlar
+  scheduledMaintenance: Planlı bakım
+  scheduledMaintenanceSummaryStarted: $DATE tarihinde başladı, $DURATION dakika
+  scheduledMaintenanceSummaryStarts: $DATE tarihinde başlayacak, $DURATION dakika
+  startedAt: Başlangıç
+  startsAt: Başlayacak
+  duration: Süre
+  durationMin: $DURATION dakika
+  incidentCompleted: Tamamlandı
+  incidentScheduled: Planlandı
+  duration24H: 24 sa
+  duration7D: 7 gün
+  duration30D: 30 gün
+  duration1Y: 1 yıl
+  durationAll: tümü
+  locale: tr-TR
